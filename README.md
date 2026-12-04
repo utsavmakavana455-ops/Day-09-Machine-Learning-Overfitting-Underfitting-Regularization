@@ -1,5 +1,6 @@
 Day 09 – Machine Learning: Overfitting, Underfitting & Regularization
 My Learning Journey
+
 On Day 9 of my Machine Learning journey, I focused on understanding why a model can perform well on its training data but struggle with new, unseen examples. After learning model evaluation on Day 8, I explored how model complexity affects performance and how regularization can help reduce overfitting.
 Topics I Covered
 1. Overfitting
